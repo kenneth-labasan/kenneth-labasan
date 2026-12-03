@@ -9,8 +9,6 @@ I am currently seeking entry-level opportunities in Network Operations, Network 
 
 ## Certifications
 
-## Certifications
-
 - [Cisco Certified Network Associate (CCNA)](https://cp.certmetrics.com/cisco/en/public/verify/credential/dd584fc055ea4bc78c98ff1375df305e)
 - [Microsoft Certified: Azure Fundamentals (AZ-900)](https://learn.microsoft.com/en-us/users/kennethlabasan-2011/credentials/27c360de791b962d)
 
