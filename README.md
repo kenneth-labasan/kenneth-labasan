@@ -61,4 +61,4 @@ A physical home network redesign applying CCNA networking concepts to real-world
 
 ## Connect With Me
 
-- LinkedIn: [Add your LinkedIn profile URL here]
+- [LinkedIn](www.linkedin.com/in/kennethlabasan)
