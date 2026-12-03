@@ -1,7 +1,7 @@
 
 # About Me
 
-CCNA and Microsoft Azure Fundamentals certified IT professional in development, with a strong interest in networking, network operations, and IT infrastructure.
+I am an aspiring network engineer with CCNA and Microsoft Azure Fundamentals (AZ-900) certifications, focused on networking, network operations, and IT infrastructure.
 
 I develop practical technical skills through self-directed home lab projects involving physical networking equipment, Linux, virtualization, infrastructure configuration, and systematic troubleshooting.
 
